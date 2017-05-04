@@ -19,7 +19,9 @@
     1. Синтаксис – скриплети, изрази, директиви и т.н.
     2. Custom tags – употреба, JSTL, tag files и т.н.
 5. Spring Framework
-    1. Dependency Injection (DI) и Inversion of Control (IoC)
+    1. Шаблони използвани в Spring Framework
+        1. Dependency Injection (DI) и Inversion of Control (IoC)
+        2. Proxy (Посредник)
     2. Spring Been и неговият жизнен цикъл
     3. Java конфигурация и търсене в пътя с класовете (classpath scanning)
 6. Spting MVC – основи на съвременото web програмиране
