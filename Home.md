@@ -18,12 +18,16 @@
 4. Java Server Pages
     1. Синтаксис – скриплети, изрази, директиви и т.н.
     2. Custom tags – употреба, JSTL, tag files и т.н.
-5. Spting MVC – основи на съвременото web програмиране
+5. Spring Framework
+    1. Dependency Injection (DI) и Inversion of Control (IoC)
+    2. Spring Been и неговият жизнен цикъл
+    3. Java конфигурация и търсене в пътя с класовете (classpath scanning)
+6. Spting MVC – основи на съвременото web програмиране
     1. Защо не Servlet API + JSP?
     2. Анотации и основни концепции
     3. Работа с форми – свързване и валидация
     4. Spring tag library
-6. ReactJS - основи на съврененият потребителски интерфейс
+7. ReactJS - основи на съврененият потребителски интерфейс
     1. Защо не JSP, JSF или нещо подобно?
     2. Основни концепции и инструменти за работа
     3. Въведение в ES6 и JSX синтакса
