@@ -37,3 +37,4 @@
     5. Свойства (properties) на компонента
     6. Състояние (state) на компонента
     6. [Условно рендиране](https://facebook.github.io/react/docs/conditional-rendering.html)
+    7. [Пример - Ticker](https://jsbin.com/yijawir/5/edit?js,output)
