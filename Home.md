@@ -33,7 +33,7 @@
     1. [Защо ReactJS](https://hrabur.github.io/reactjs-for-java-devs/#/subject)?
     2. Основни концепции и инструменти за работа
     3. Въведение в ES6 и JSX синтакса
-    4. Компоненти - обектно ориентирани и функционални
+    4. [Компоненти - обектно ориентирани и функционални](https://facebook.github.io/react/docs/components-and-props.html)
     5. Свойства (properties) на компонента
     6. Състояние (state) на компонента
     6. [Условно рендиране](https://facebook.github.io/react/docs/conditional-rendering.html)
