@@ -30,6 +30,10 @@
     3. Работа с форми – свързване и валидация
     4. Spring tag library
 7. ReactJS - основи на съврененият потребителски интерфейс
-    1. Защо не JSP, JSF или нещо подобно?
+    1. [Защо ReactJS](https://hrabur.github.io/reactjs-for-java-devs/#/subject)?
     2. Основни концепции и инструменти за работа
     3. Въведение в ES6 и JSX синтакса
+    4. Компоненти - обектно ориентирани и функционални
+    5. Свойства (properties) на компонента
+    6. Състояние (state) на компонента
+    6. [Условно рендиране](https://facebook.github.io/react/docs/conditional-rendering.html)
