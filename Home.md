@@ -40,7 +40,7 @@
     7. [Пример - Ticker](https://jsbin.com/yijawir/5/edit?js,output)
 
 Материали с които може да бъде надграден курса (не са необходими за изпита :-)
-* [Presentational and Container Components, article by Dan Abramov] (https://medium.com/@dan_abramov/smart-and-dumb-components-7ca2f9a7c7d0)
+* [Presentational and Container Components, article by Dan Abramov](https://medium.com/@dan_abramov/smart-and-dumb-components-7ca2f9a7c7d0)
 * [You Might Not Need Redux, article by Dan Abramov](https://medium.com/@dan_abramov/you-might-not-need-redux-be46360cf367)
 * [Flux vs MVC (Design patterns)](https://medium.com/hacking-and-gonzo/flux-vs-mvc-design-patterns-57b28c0f71b7)
 * [Getting Started with Redux, web course by Dan Abramov](https://egghead.io/courses/getting-started-with-redux)
