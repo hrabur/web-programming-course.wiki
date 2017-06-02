@@ -37,6 +37,7 @@
     5. Свойства (properties) на компонента
     6. Състояние (state) на компонента
     6. [Условно рендиране](https://facebook.github.io/react/docs/conditional-rendering.html)
+    7. [Работа с форми](https://facebook.github.io/react/docs/forms.html) - [контролирани](https://facebook.github.io/react/docs/forms.html) и [неконтролитани](https://facebook.github.io/react/docs/uncontrolled-components.html) компоненти
     7. [Пример - Ticker](https://jsbin.com/yijawir/5/edit?js,output)
 
 Материали с които може да бъде надграден курса (не са необходими за изпита :-)
