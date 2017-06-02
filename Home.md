@@ -28,17 +28,17 @@
     1. Защо не Servlet API + JSP? (няма да е в теста)
     2. Анотации и основни концепции
     3. Работа с форми – свързване и валидация (няма да е в теста)
-    4. Spring tag library (няма да е в теста))
+    4. Spring tag library (няма да е в теста)
 7. ReactJS - основи на съврененият потребителски интерфейс
-    1. [Защо ReactJS](https://hrabur.github.io/reactjs-for-java-devs/#/subject)?
+    1. [Защо ReactJS](https://hrabur.github.io/reactjs-for-java-devs/#/subject)? (няма да е в теста)
     2. Основни концепции и инструменти за работа
-    3. Въведение в ES6 и JSX синтакса
+    3. Въведение в ES6 и JSX синтакса (няма да е в теста)
     4. [Компоненти - обектно ориентирани и функционални](https://facebook.github.io/react/docs/components-and-props.html)
     5. Свойства (properties) на компонента
     6. Състояние (state) на компонента
     6. [Условно рендиране](https://facebook.github.io/react/docs/conditional-rendering.html)
-    7. [Работа с форми](https://facebook.github.io/react/docs/forms.html) - [контролирани](https://facebook.github.io/react/docs/forms.html) и [неконтролитани](https://facebook.github.io/react/docs/uncontrolled-components.html) компоненти
-    7. [Пример - Ticker](https://jsbin.com/yijawir/5/edit?js,output)
+    7. [Работа с форми](https://facebook.github.io/react/docs/forms.html) - [контролирани](https://facebook.github.io/react/docs/forms.html) и [неконтролитани](https://facebook.github.io/react/docs/uncontrolled-components.html) компоненти (няма да е в теста)
+    7. [Пример - Ticker](https://jsbin.com/yijawir/5/edit?js,output) (няма да е в теста)
 
 Материали с които може да бъде надграден курса (не са необходими за изпита :-)
 * [Presentational and Container Components, article by Dan Abramov](https://medium.com/@dan_abramov/smart-and-dumb-components-7ca2f9a7c7d0)
