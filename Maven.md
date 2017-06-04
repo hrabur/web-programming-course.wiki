@@ -24,7 +24,7 @@ Maven се базира на четери основни концепции:
 <artifactId>web-programming-course</artifactId>
 <version>1.0.0-SNAPSHOT</version>
 ```
-## Предефинирани стъпки (build lifecycle)
+## Стандартни стъпки (build lifecycle)
 
 Повечето проекти, независимо на какъв език са написани и какъв инструмент за изграждане използват, споделят общ набор от стъпки за да се получи крайният резултат. Тези общи стъпки са идентифицирани и [заложени в Maven по подразбиране](https://maven.apache.org/guides/introduction/introduction-to-the-lifecycle.html). Ето и някои от най-често използваните (пълен списък има [тук](https://maven.apache.org/guides/introduction/introduction-to-the-lifecycle.html#Lifecycle_Reference)):
 
