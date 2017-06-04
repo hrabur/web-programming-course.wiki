@@ -17,7 +17,7 @@
     3. web.xml
 4. Java Server Pages
     1. Синтаксис – скриплети, изрази, директиви и т.н.
-    2. Custom tags – употреба, JSTL, tag files и т.н.
+    2. Custom tags – употреба, JSTL, tag files и т.н. (няма да е в теста)
 5. Spring Framework
     1. Шаблони използвани в Spring Framework
         1. Dependency Injection (DI) и Inversion of Control (IoC)
