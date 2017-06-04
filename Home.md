@@ -10,8 +10,9 @@
     3. [Хранилища (Maven repository)](https://github.com/hrabur/web-programming-course/wiki/Maven#%D0%A5%D1%80%D0%B0%D0%BD%D0%B8%D0%BB%D0%B8%D1%89%D0%B0-%D0%B7%D0%B0-%D0%B0%D1%80%D1%82%D0%B5%D1%84%D0%B0%D0%BA%D1%82%D0%B8-repositories)
     4. [Стандартна структура](https://maven.apache.org/guides/introduction/introduction-to-the-standard-directory-layout.html)
 2. [[HTTP|HTTP]] и REST – базови концепции за да може да се осмисли как работи едно Web приложение и Servlet API-то
-    1. Request/Response и техният формат
-    2. HTTP методи – GET/POST/...
+    1. [URL](https://github.com/hrabur/web-programming-course/wiki/HTTP#url-aka-uri)
+    2. [Request/Response и техният формат](https://github.com/hrabur/web-programming-course/wiki/HTTP#http-1)
+    2. [HTTP методи – GET/POST/...](https://github.com/hrabur/web-programming-course/wiki/HTTP#http-1)
 3. Servlet API – основи на web програмирането. Концепции и примери
     1. [Servlet](http://docs.oracle.com/javaee/6/tutorial/doc/bnafu.html) и [жизнен цикъл](http://docs.oracle.com/javaee/6/tutorial/doc/bnafi.html)
     2. [Споделяне на информация, контексти и жизнен цикъл](http://docs.oracle.com/javaee/6/tutorial/doc/bnafo.html)
