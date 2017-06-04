@@ -1,4 +1,4 @@
-# HTTP и REST – базови концепции
+# HTTP
 
 ## URL (aka URI)
 
