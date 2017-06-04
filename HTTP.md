@@ -68,4 +68,16 @@ CRLF
 
 Другата част от отговора не се отличава съществено от структурата на заявката, а имено хедъри и евентуално съдържание.
 
-Основни характеристики на HTTP протокола
+# REST
+
+[REST](https://en.wikipedia.org/wiki/Representational_state_transfer) е сравнително нова концепция за реализиране на web услуги (web services) използващи максимално функционалноста на HTTP протокола, т.е. методите предоставени от HTTP (`GET`, `POST`, `PUT`, etc.) приложени върху ресурси (URL).
+
+За сравнение SOAP web услугите използват само `POST` метод към определен URL, като описанието на действието и даните за него са част от съдържанието на заявката.
+
+Съответствието на така нареяените CRUD (create, read, update, delete) операции в REST е както следва:
+* Create - `POST`
+* Read - `GET`
+* Update - `PUT` или `PATCH` ([idempotent](http://javarevisited.blogspot.bg/2016/05/what-are-idempotent-and-safe-methods-of-HTTP-and-REST.html))
+* Delete - `DELETE`
+
+Кратко въведение в REST може да се намери [тук](https://www.infoq.com/articles/rest-introduction)
