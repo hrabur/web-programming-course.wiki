@@ -12,7 +12,8 @@
 2. [[HTTP|HTTP]] и REST – базови концепции за да може да се осмисли как работи едно Web приложение и Servlet API-то
     1. [URL](https://github.com/hrabur/web-programming-course/wiki/HTTP#url-aka-uri)
     2. [Request/Response и техният формат](https://github.com/hrabur/web-programming-course/wiki/HTTP#http-1)
-    2. [HTTP методи – GET/POST/...](https://github.com/hrabur/web-programming-course/wiki/HTTP#http-1)
+    3. [HTTP методи – GET/POST/...](https://github.com/hrabur/web-programming-course/wiki/HTTP#http-1)
+    4. [REST](https://www.infoq.com/articles/rest-introduction)
 3. Servlet API – основи на web програмирането. Концепции и примери
     1. [Servlet](http://docs.oracle.com/javaee/6/tutorial/doc/bnafu.html) и [жизнен цикъл](http://docs.oracle.com/javaee/6/tutorial/doc/bnafi.html)
     2. [Споделяне на информация, контексти и жизнен цикъл](http://docs.oracle.com/javaee/6/tutorial/doc/bnafo.html)
