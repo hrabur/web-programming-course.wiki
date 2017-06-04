@@ -5,9 +5,9 @@
 ## Конспект
 
 1. [[Maven|maven]] – базови концепции, насочени основно към това как да си компилират и стартират примерите със разбиране какво се прави.
-    1. Жизнен цикъл на build-а
-    2. Зависимости (dependencies)
-    3. Централно хранилище (Maven repository)
+    1. [Жизнен цикъл на build-а](https://github.com/hrabur/web-programming-course/wiki/Maven#%D0%9F%D1%80%D0%B5%D0%B4%D0%B5%D1%84%D0%B8%D0%BD%D0%B8%D1%80%D0%B0%D0%BD%D0%B8-%D1%81%D1%82%D1%8A%D0%BF%D0%BA%D0%B8-build-lifecycle)
+    2. [Зависимости (dependencies)](https://github.com/hrabur/web-programming-course/wiki/Maven#%D0%A3%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B0-%D0%B7%D0%B0%D0%B2%D0%B8%D1%81%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D0%B8)
+    3. [Хранилища (Maven repository)](https://github.com/hrabur/web-programming-course/wiki/Maven#%D0%A5%D1%80%D0%B0%D0%BD%D0%B8%D0%BB%D0%B8%D1%89%D0%B0-%D0%B7%D0%B0-%D0%B0%D1%80%D1%82%D0%B5%D1%84%D0%B0%D0%BA%D1%82%D0%B8-repositories)
 2. [[HTTP|HTTP]] и REST – базови концепции за да може да се осмисли как работи едно Web приложение и Servlet API-то
     1. Request/Response и техният формат
     2. HTTP методи – GET/POST/...
