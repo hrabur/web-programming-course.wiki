@@ -1,6 +1,6 @@
-# Въведение във web програмирането с Java и JavaScript.
+# Въведение в web програмирането с Java и JavaScript.
 
-Практически курс насочен към изучаване на инструменти и технологии необходими за изграждане на съвременно Java и JavaScript базирано web приложение. По време на курса стъпка по стъпка се изгражда работещо web приложение с технологиите SpringBoot, Spring MVC и ReactJS. Курса е предназначен за студентите изучавали Java.
+Практически курс насочен към изучаване на инструменти и технологии необходими за изграждане на съвремени Java и JavaScript базирани web приложения. По време на курса стъпка по стъпка се изгражда работещо web приложение със [Spring Boot](https://spring.io/projects/spring-boot), [Spring MVC](https://docs.spring.io/spring/docs/5.1.6.RELEASE/spring-framework-reference/web.html#spring-web) и [ReactJS](https://reactjs.org/). Курса е предназначен за студентите изучавали Java.
 
 ## Конспект
 
