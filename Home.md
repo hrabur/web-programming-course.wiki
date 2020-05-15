@@ -1,5 +1,6 @@
-Primary link: https://meet.jit.si/WillingHandlingsParkUnfortunately
-In case of troubles with primary link: https://meet.google.com/bjf-sokv-bhd
+Online course meeting:
+- Primary link: https://meet.jit.si/WillingHandlingsParkUnfortunately
+- In case of troubles with primary link: https://meet.google.com/bjf-sokv-bhd
 
 # Въведение в web програмирането с Java и JavaScript.
 
