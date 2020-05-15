@@ -1,3 +1,6 @@
+Primary link: https://meet.jit.si/WillingHandlingsParkUnfortunately
+In case of troubles with primary link: https://meet.google.com/bjf-sokv-bhd
+
 # Въведение в web програмирането с Java и JavaScript.
 
 Практически курс насочен към изучаване на инструменти и технологии необходими за изграждане на съвремени Java и JavaScript базирани web приложения. По време на курса стъпка по стъпка се изгражда работещо web приложение със [Spring Boot](https://spring.io/projects/spring-boot), [Spring MVC](https://docs.spring.io/spring/docs/5.1.6.RELEASE/spring-framework-reference/web.html#spring-web) и [ReactJS](https://reactjs.org/). Курса е предназначен за студентите изучавали Java.
