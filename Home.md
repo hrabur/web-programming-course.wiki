@@ -1,6 +1,5 @@
 Online course meeting:
-- Primary link: https://meet.jit.si/WillingHandlingsParkUnfortunately
-- In case of troubles with primary link: https://meet.google.com/bjf-sokv-bhd
+- MS Teams: https://teams.microsoft.com/l/meetup-join/19:meeting_ZWNhN2QwMDItMzc1NS00ZDIwLThjMmItNGQ4NmE1ODM5YzJl@thread.v2/0?context=%7B%22Tid%22:%22fc2be715-4a94-42dd-832d-9d7dbb73c754%22,%22Oid%22:%22b9ad267b-3686-4dbf-92de-ffb4d328e823%22%7D
 
 # Въведение в web програмирането с Java и JavaScript.
 
