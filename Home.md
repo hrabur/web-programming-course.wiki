@@ -1,3 +1,7 @@
+# Тест и представяне на практически задачи
+* На 4 юни 2021 след почивката колегите които са готови с практическата задача, ще могат да я представят
+* На 11 юни 2021 в MS Teams на линка по-долу ще се проведе теста и представянето на практическите задачи
+
 Online course meeting:
 - MS Teams: https://teams.microsoft.com/l/meetup-join/19:meeting_ZWNhN2QwMDItMzc1NS00ZDIwLThjMmItNGQ4NmE1ODM5YzJl@thread.v2/0?context=%7B%22Tid%22:%22fc2be715-4a94-42dd-832d-9d7dbb73c754%22,%22Oid%22:%22b9ad267b-3686-4dbf-92de-ffb4d328e823%22%7D
 
