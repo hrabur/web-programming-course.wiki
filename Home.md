@@ -1,17 +1,14 @@
-# Изпит
+# Въведение в web програмирането с Java и JavaScript 
 
-Изпита ще бъде под формата на тест или практическа задача (за който има желание) и ще се провде присъствено на 31.03.2023
+* _Петък от 8:45 до 13:00 в 547 компютърна зала, от 23.02 до 05.04.2024 включително_
+* _[Goggle Classroom](https://classroom.google.com/u/3/c/NjYzNzg4Mzc5MjQ0)_
 
-Goggle Classroom: ???
-
-# Въведение в web програмирането с Java и JavaScript.
-
-Практически курс насочен към изучаване на инструменти и технологии необходими за изграждане на съвремени Java и JavaScript базирани web приложения. По време на курса стъпка по стъпка се изгражда работещо web приложение със [Spring Boot](https://spring.io/projects/spring-boot), [Spring MVC](https://docs.spring.io/spring/docs/5.1.6.RELEASE/spring-framework-reference/web.html#spring-web) и [ReactJS](https://reactjs.org/). Курса е предназначен за студентите изучавали Java.
+Практически курс, насочен към изучаване на инструменти и технологии необходими за изграждане на съвремени web приложения с Java и JavaScript. По време на курса, стъпка по стъпка, се изгражда работещо web приложение с логика (back-end) реализирана със [Spring Boot](https://spring.io/projects/spring-boot), [Spring MVC](https://docs.spring.io/spring/docs/5.1.6.RELEASE/spring-framework-reference/web.html#spring-web) и [Spring Data JPA](https://docs.spring.io/spring-data/jpa/reference/jpa.html) и web потребителски интерфейс (front-end) с [ReactJS](https://reactjs.org/). Курса е предназначен за студентите изучавали Java.
 
 ## Конспект
 
-1. [[Maven|maven]] – базови концепции, насочени основно към това как да си компилират и стартират примерите със разбиране какво се прави.
-    1. [Стандартни стъпки](https://github.com/hrabur/web-programming-course/wiki/Maven#%D0%A1%D1%82%D0%B0%D0%BD%D0%B4%D0%B0%D1%80%D1%82%D0%BD%D0%B8-%D1%81%D1%82%D1%8A%D0%BF%D0%BA%D0%B8-build-lifecycle)
+1. [[Maven|maven]] – базови концепции, насочени основно към това как да си компилират и стартират примерите с разбиране какво се прави.
+    1. [Стандартни стъпки (Build Lifecycle)](https://github.com/hrabur/web-programming-course/wiki/Maven#%D0%A1%D1%82%D0%B0%D0%BD%D0%B4%D0%B0%D1%80%D1%82%D0%BD%D0%B8-%D1%81%D1%82%D1%8A%D0%BF%D0%BA%D0%B8-build-lifecycle)
     2. [Зависимости (Dependencies)](https://github.com/hrabur/web-programming-course/wiki/Maven#%D0%A3%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B0-%D0%B7%D0%B0%D0%B2%D0%B8%D1%81%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D0%B8)
     3. [Хранилища (Maven repository)](https://github.com/hrabur/web-programming-course/wiki/Maven#%D0%A5%D1%80%D0%B0%D0%BD%D0%B8%D0%BB%D0%B8%D1%89%D0%B0-%D0%B7%D0%B0-%D0%B0%D1%80%D1%82%D0%B5%D1%84%D0%B0%D0%BA%D1%82%D0%B8-repositories)
     4. [Стандартна структура](https://maven.apache.org/guides/introduction/introduction-to-the-standard-directory-layout.html)
